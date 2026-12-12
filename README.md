@@ -42,6 +42,24 @@ The application is designed to make bus booking management faster, easier, and m
 5. Booking Reports
 6. Database Management
 
+
+
+dashboard:
+<img width="1532" height="720" alt="dashboard" src="https://github.com/user-attachments/assets/21926d6a-f6cd-476a-9e7f-029a410747b5" />
+
+add:
+<img width="1532" height="722" alt="add" src="https://github.com/user-attachments/assets/2930b9f3-a4ae-4276-bf65-208bd0f43152" />
+
+
+<img width="1536" height="306" alt="Screenshot 2026-12-12 120203" src="https://github.com/user-attachments/assets/a6c73c3c-1978-452c-827e-b9554ea56550" />
+
+
+<img width="1536" height="306" alt="booking record" src="https://github.com/user-attachments/assets/40c62d2b-ad01-4f66-bc11-5dfb54d1eb89" />
+
+
+
+
+
 ## 🌐 Live Deployment
 
 The application is deployed using Railway.
