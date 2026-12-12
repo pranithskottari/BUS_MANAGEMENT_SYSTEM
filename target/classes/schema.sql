@@ -1,0 +1,1 @@
+CREATE DATABASE IF NOT EXISTS bus_booking_db;

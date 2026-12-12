@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WayGo | Add New Booking</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="booking-page">
+<header class="booking-header"><a href="index.html" class="back-link">← Back to dashboard</a><h1 id="formTitle">Add New Booking</h1><a href="index.html" class="close-link" aria-label="Close">×</a></header>
+<main class="booking-layout">
+  <section class="bus-choice-grid" id="busChoices">
+    <button type="button" class="bus-choice active" data-bus="KA-19-AB-1234" data-type="Express" data-source="Moodbidri" data-destination="Mangalore" data-fare="60"><strong>KA-19-AB-1234 <span>Express</span></strong><small>Moodbidri → Mangalore · <b>₹60</b></small></button>
+    <button type="button" class="bus-choice" data-bus="KA-19-CD-2345" data-type="Express" data-source="Moodbidri" data-destination="Udupi" data-fare="80"><strong>KA-19-CD-2345 <span>Express</span></strong><small>Moodbidri → Udupi · <b>₹80</b></small></button>
+    <button type="button" class="bus-choice" data-bus="KA-20-EF-3456" data-type="Ordinary" data-source="Karkala" data-destination="Hebri" data-fare="35"><strong>KA-20-EF-3456 <span>Ordinary</span></strong><small>Karkala → Hebri · <b>₹35</b></small></button>
+    <button type="button" class="bus-choice" data-bus="KA-19-GH-4567" data-type="Sleeper" data-source="Bangalore" data-destination="Mangalore" data-fare="500"><strong>KA-19-GH-4567 <span>Sleeper</span></strong><small>Bangalore → Mangalore · <b>₹500</b></small></button>
+  </section>
+  <form id="bookingForm" class="booking-workspace">
+    <input type="hidden" id="bookingId">
+    <section class="seat-panel">
+      <div class="seat-panel-title"><strong>Select Seat Box (1–50)</strong><span id="selectedBusLabel">KA-19-AB-1234</span></div>
+      <div class="seat-legend"><span><i class="legend-seat available"></i>Available</span><span><i class="legend-seat selected"></i>Selected</span><span><i class="legend-seat booked"></i>Booked</span></div>
+      <div class="bus-interior">
+        <div class="bus-front"><span>DOOR</span><span>DRIVER ◉</span></div>
+        <div id="seatGrid" class="seat-grid" aria-label="Choose a seat"></div>
+        <div class="seat-footnote">Choose one available seat. Booked seats cannot be selected.</div>
+      </div>
+    </section>
+    <section class="details-panel">
+      <div class="mb-3"><label class="form-label" for="passengerName">Passenger Name *</label><input class="form-control form-control-lg" id="passengerName" maxlength="100" required placeholder="Enter passenger name"></div>
+      <div class="form-grid">
+        <div><label class="form-label" for="busNumber">Bus Number *</label><input class="form-control" id="busNumber" readonly required></div>
+        <div><label class="form-label" for="travelDate">Travel Date *</label><input type="date" class="form-control" id="travelDate" required></div>
+        <div><label class="form-label" for="source">Source *</label><input class="form-control" id="source" required></div>
+        <div><label class="form-label" for="destination">Destination *</label><input class="form-control" id="destination" required></div>
+        <div><label class="form-label" for="seatNumber">Seat Number (1–50) *</label><input class="form-control readonly-field" id="seatNumber" readonly required placeholder="Select a seat"></div>
+        <div><label class="form-label" for="ticketFare">Ticket Fare (₹) *</label><input class="form-control fare-field" id="ticketFare" type="number" min="1" step="0.01" required readonly></div>
+      </div>
+      <div id="formMessage" class="form-message" role="status"></div>
+      <div class="booking-actions"><button type="submit" class="btn btn-primary btn-lg flex-grow-1" id="saveBtn">Save Booking</button><button type="button" class="btn btn-outline-secondary btn-lg" id="resetBtn">Reset</button><a class="btn btn-light btn-lg" href="index.html">Close</a></div>
+    </section>
+  </form>
+</main>
+<div class="toast-container position-fixed bottom-0 end-0 p-3"><div id="appToast" class="toast" role="alert"><div class="toast-header"><strong class="me-auto">WayGo</strong><button type="button" class="btn-close" data-bs-dismiss="toast"></button></div><div class="toast-body" id="toastText"></div></div></div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
